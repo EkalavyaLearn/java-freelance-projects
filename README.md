@@ -1,3 +1,5 @@
+✅ This project runs fully online via Replit – no local setup required.
+
 # Student Management System (Java)
 
 A console-based Java application demonstrating core Java concepts.
